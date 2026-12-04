@@ -25,3 +25,8 @@ Thumbs.db
 
 # Archivos temporales
 *.tmp
+
+# Configuración local de la base de datos (no se sube a GitHub)
+*.local.properties
+*.db.properties
+/db.local.properties
