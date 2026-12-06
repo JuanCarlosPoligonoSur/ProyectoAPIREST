@@ -1,5 +1,7 @@
 package com.ada.apirest.entities;
 
+import java.time.LocalDateTime;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -14,13 +16,13 @@ public class Contrato {
     private int id_contrato;
 
     @Column(name = "fecha_recogida_propuesta")
-    private String fecha_recogida_propuesta;
+    private LocalDateTime fecha_recogida_propuesta;
 
     @Column(name = "fecha_entrega_propuesta")
-    private String fecha_entrega_propuesta;
+    private LocalDateTime fecha_entrega_propuesta;
 
     @Column(name = "firma")
-    private String firma;
+    private LocalDateTime firma;
 
     @Column(name = "dni_cliente")
     private String dni_cliente;
@@ -28,7 +30,7 @@ public class Contrato {
     @Column(name = "vin")
     private String vin;
 
-    public Contrato(int id_contrato, String fecha_recogida_propuesta, String fecha_entrega_propuesta, String firma, String dni_cliente, String vin) {
+    public Contrato(int id_contrato, LocalDateTime fecha_recogida_propuesta, LocalDateTime fecha_entrega_propuesta, LocalDateTime firma, String dni_cliente, String vin) {
         this.id_contrato = id_contrato;
         this.fecha_recogida_propuesta = fecha_recogida_propuesta;
         this.fecha_entrega_propuesta = fecha_entrega_propuesta;
@@ -48,27 +50,27 @@ public class Contrato {
         this.id_contrato = id_contrato;
     }
 
-    public String getFecha_recogida_propuesta() {
+    public LocalDateTime getFecha_recogida_propuesta() {
         return fecha_recogida_propuesta;
     }
 
-    public void setFecha_recogida_propuesta(String fecha_recogida_propuesta) {
+    public void setFecha_recogida_propuesta(LocalDateTime fecha_recogida_propuesta) {
         this.fecha_recogida_propuesta = fecha_recogida_propuesta;
     }
 
-    public String getFecha_entrega_propuesta() {
+    public LocalDateTime getFecha_entrega_propuesta() {
         return fecha_entrega_propuesta;
     }
 
-    public void setFecha_entrega_propuesta(String fecha_entrega_propuesta) {
+    public void setFecha_entrega_propuesta(LocalDateTime fecha_entrega_propuesta) {
         this.fecha_entrega_propuesta = fecha_entrega_propuesta;
     }
 
-    public String getFirma() {
+    public LocalDateTime getFirma() {
         return firma;
     }
 
-    public void setFirma(String firma) {
+    public void setFirma(LocalDateTime firma) {
         this.firma = firma;
     }
 

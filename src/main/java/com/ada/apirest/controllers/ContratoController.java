@@ -117,9 +117,7 @@ public class ContratoController {
     private boolean datosObligatoriosInvalidos(Contrato contrato) {
         return contrato == null
                 || contrato.getFecha_recogida_propuesta() == null
-                || contrato.getFecha_recogida_propuesta().isBlank()
                 || contrato.getFecha_entrega_propuesta() == null
-                || contrato.getFecha_entrega_propuesta().isBlank()
                 || contrato.getDni_cliente() == null
                 || contrato.getDni_cliente().isBlank()
                 || contrato.getVin() == null
